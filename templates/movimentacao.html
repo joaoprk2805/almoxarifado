@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Movimentação</title>
+<script src="static/login.js"></script>
+<link rel="stylesheet" href="static/style.css">
+</head>
+
+<body onload="carregarItens()">
+
+<h2>Movimentar Estoque</h2>
+
+<select id="item_select"></select>
+
+<br><br>
+<input id="quantidade" type="number" placeholder="Quantidade">
+
+<br><br>
+<button onclick="movimentar(1)">Entrada</button>
+<button onclick="movimentar(-1)">Saída</button>
+<button onclick="excluir()">Excluir Item</button>
+
+<br><br>
+<a href="templates/tela2.html">
+<button>Voltar</button>
+</a>
+</body>
+</html>
